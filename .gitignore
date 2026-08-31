@@ -1,0 +1,14 @@
+# LaTeX build artifacts
+thesis-work/*.aux
+thesis-work/*.bbl
+thesis-work/*.blg
+thesis-work/*.log
+thesis-work/*.out
+thesis-work/*.toc
+thesis-work/*.lof
+thesis-work/*.lot
+thesis-work/*.pdf
+thesis-work/.skill-*.log
+
+# Skill validation reports
+thesis-work/SKILL_*.json

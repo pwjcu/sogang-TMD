@@ -1,0 +1,15 @@
+{
+  "variant": "master-thesis",
+  "language": "korean",
+  "title_korean": "멀티모달 인공지능 연구: 문헌 탐색 및 연구 주제 도출",
+  "title_english": "Multimodal Artificial Intelligence Research: Literature Exploration and Topic Identification",
+  "author_korean_spaced": "전 치 욱",
+  "author_english": "Jeon Chiwook",
+  "author_korean_nospace": "김태훈",
+  "adviser": "□ □ □",
+  "submission_deadline": "2027년 2월 00일",
+  "examination_date": "2027년 7월",
+  "gradyear_english": "December 2027",
+  "gradyear_korean": "2027년 8월",
+  "committee": ["미정교수", "미정교수", "미정교수"]
+}

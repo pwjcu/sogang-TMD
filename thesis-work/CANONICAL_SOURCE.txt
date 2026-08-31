@@ -1,0 +1,9 @@
+Canonical template: Technology_v1.14
+Canonical ZIP SHA-256: d9298f73961f6135656ff489f6df611111c40e9d60de3dcabe6df1c1225239ea
+Variant: master-thesis
+Source folder: Template_Master_Thesis
+Degree option applied to working main.tex: master
+Language option applied to working main.tex: korean
+sgmeta_report.cls SHA-256 before user edits: 8cbe7ec4be65737542314ea07369597883d000dc0da7f428d4fd82264ee22f6b
+refs.bib SHA-256 before user edits: 6b0a251ca87c02a821dc40b83d7d0528065534bf5981c12515827f45c6854e54
+Note: main.tex was derived from the canonical byte-identical guide.tex and only its documentclass options were corrected for the selected route.
